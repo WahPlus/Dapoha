@@ -1,0 +1,27 @@
+summaries:
+  Empty: values.filter(value.isType("null")).length
+filters:
+  and:
+    - file.inFolder("Däpoha/Dictionary")
+formulas:
+  Is root?: Origin == "root"
+properties:
+  formula.Is root?:
+    displayName: Root
+views:
+  - type: table
+    name: Table
+    groupBy:
+      property: formula.Is root?
+      direction: DESC
+    order:
+      - file.name
+      - English equivalent(s)
+      - Origin
+    sort:
+      - property: Origin
+        direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: formula.Is root?
+        direction: DESC
