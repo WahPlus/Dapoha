@@ -1,4 +1,0 @@
----
-English equivalent(s):
-Origin:
----

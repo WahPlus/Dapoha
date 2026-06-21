@@ -1,4 +1,6 @@
 ---
-English equivalent(s): no/not
+English equivalent(s):
+  - no
+  - not
 Origin: root
 ---

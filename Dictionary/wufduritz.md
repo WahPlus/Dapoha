@@ -1,5 +1,5 @@
 ---
 English equivalent(s):
   - dog
-Origin:
+Origin: root
 ---

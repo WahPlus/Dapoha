@@ -1,5 +1,5 @@
 ---
 English equivalent(s):
   - cat
-Origin:
+Origin: root
 ---
